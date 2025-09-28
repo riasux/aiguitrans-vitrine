@@ -1,0 +1,27 @@
+{
+  "name": "AIGUITRANS - Transport & Logistique",
+  "short_name": "AIGUITRANS",
+  "description": "Solutions professionnelles de transport routier, messagerie express et organisation logistique",
+  "icons": [
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#1B365D",
+  "background_color": "#FFFFFF",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
+}
